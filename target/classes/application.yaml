@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-spring-webflux-nosql
+  data:
+    mongodb:
+      uri: mongodb+srv://brendadelaoflorindez_db_user:X3mypPbp16lLDU5O@cluster0.x3izcac.mongodb.net/02_brenda_delao?retryWrites=true&w=majority
+
